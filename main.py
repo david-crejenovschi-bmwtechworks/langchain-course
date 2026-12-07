@@ -2,7 +2,7 @@ from os import getenv
 
 from dotenv import load_dotenv
 
-from langchain_google_genai import ChatGoogleGenerativeAI
+from langchain_ollama import ChatOllama
 from langchain_core.prompts import PromptTemplate
 
 load_dotenv()
@@ -26,8 +26,8 @@ def main():
         template=summary_template,
     )
 
-    llm = ChatGoogleGenerativeAI(
-        model="gemini-3.5-flash",
+    llm = ChatOllama(
+        model="gemma3:270m",
         temperature=0,
     )
 
