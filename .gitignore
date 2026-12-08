@@ -1,0 +1,47 @@
+# Python bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[0-9]*
+
+# Virtual environments
+venv/
+env/
+.env/
+**.venv/
+
+# VS Code workspace settings (local)
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Environment variables & secrets
+.env
+.env.*
+secret*.txt
+
+# IDE/extension metadata
+.vscode-test
+**/.cache/
+.nyc_output
+coverage/
+**.coverage
+
+# Build artifacts
+build/
+dist/
+*.log
+debug*.log
+pydevd*.log
+
+# Generated files
+*.xlf
+package.nls.*.json
+l10n/
+
+# Other Python test artifacts
+pytest_cache/
+.tox/
+.coverage
+htmlcov/
